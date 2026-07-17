@@ -1,0 +1,54 @@
+
+▶️ How to Run This Project Locally
+
+Follow these steps to run the application on your system.
+
+▶️Install Python 3.12.10
+link: https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+
+1️⃣ Install Visual Studio(VS Code) from official page
+
+--> Open Project Folder in VS Code
+
+Open Visual Studio Code
+Click File → Open Folder
+Select the project folder and open it.
+
+--> Go to Terminal in Menu, Click on "New Terminal", recommended is "CMD"
+
+2️⃣ Create Virtual Environment
+
+Open the VS Code terminal and run:
+
+py -3.12 -m venv venv
+
+3️⃣ Activate Virtual Environment
+
+venv\Scripts\activate
+
+4️⃣ Install Required Packages
+
+pip install -r requirements.txt
+
+
+4️⃣ Run the Application
+
+  python manage.py makemigrations 
+  python manage.py migrate
+
+Run--> python manage.py runserver     <--to start the web interface.
+
+**Admin** user:  
+username: admin
+password: admin
+
+
+doctor:
+un: Airene
+pw: Hospital5$
+
+
+User:
+un: User
+pw: Client5$
+
